@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day!</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ff69b4, #ffb6c1); /* Girly pink gradient */
+            font-family: 'Arial', sans-serif;
+            color: #d63384; /* Dark pink text */
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 1.5em;
+            margin-bottom: 50px;
+        }
+        .heart-gift {
+            width: 200px;
+            height: 200px;
+            cursor: pointer;
+            transition: transform 0.2s; /* Smooth hover effect */
+        }
+        .heart-gift:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>HAPPY VALENTINES DAY!!</h1>
+    <h2>click the gift to open surprise</h2>
+    <img class="heart-gift" src="pngtree-thanksgiving-gift-heart-box-decoration-png-image_4397683-removebg-preview.png" alt="Heart Gift" onclick="window.location.href='page2.html'">
+</body>
+</html>
